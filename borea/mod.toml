@@ -1,0 +1,5 @@
+# KerbalCrew - not built yet.
+# This folder holds the KerbalCrew builder (in Builder/). Run it once: it reads the Kerbal heads from
+# your own Kerbal Space Program install and builds the mod into this folder. Until then KerbalCrew
+# adds nothing to the game. See README.txt.
+name = "KerbalCrew"

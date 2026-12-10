@@ -1,0 +1,12 @@
+# For reference only: the builder gets these itself (bundled on Windows, fetched once on Linux).
+UnityPy==1.25.4
+numpy<3
+pillow<14
+lz4
+brotli
+texture2ddecoder>=1.0.5
+astc-encoder-py>=0.1.12
+archspec>=0.2
+fsspec
+attrs
+tpk_ar==0.2.4

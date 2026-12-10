@@ -1,0 +1,48 @@
+spec_version = 1
+id = "KerbalCrew"
+type = "mod"
+name = "KerbalCrew"
+authors = ["racerx2"]
+abstract = "Puts Jebediah's, Bob's and Valentina's heads, with KSP's own faces and expressions, on the KSA crew. Built on your computer from your own copy of Kerbal Space Program."
+description = """
+KerbalCrew turns three of the KSA crew into Kerbals: Hunter becomes Jebediah, Banjo becomes Bob and Polaris becomes Valentina. The other crew in a new roster use one of the three at random, so the whole roster becomes Kerbals.
+
+The heads keep KSP's own face rig (jaw, mouth, teeth, tongue) and skin weights, and the expressions are KSP's own: panic when scared, happy faces for cheerful crew, 'wheee' faces for curious crew, sad faces for woeful crew. The kitten suit, helmet, visor and EVA pack stay, and every kitten animation still works, along with blinking and eye look-at.
+
+## It installs unbuilt: run its builder once
+
+KSP's art can't be shared, so this download contains none of it. It is the KerbalCrew mod folder with a builder inside. After installing, open the KerbalCrew mod folder, then **Builder**, and run **KerbalCrew Builder.bat** (Windows) or **KerbalCrew Builder.sh** (Linux). It reads the Kerbal heads from your own Kerbal Space Program and builds the mod into that same folder. Until then KerbalCrew adds nothing to the game.
+
+You need **Kerbal Space Program 1.12.x** (Steam or GOG, the base game is enough). On Windows the builder brings its own Python; on Linux it uses the system's Python 3 and fetches what it needs on the first run.
+
+Run the builder again after every KerbalCrew update or reinstall, and after a KSA or KSP update.
+
+## Limits
+
+- The names Hunter, Banjo and Polaris are written into the game's code, so only the looks change.
+- KSA shows each expression as one still pose, so KSP's moving faces become their pose at one second. KSP has no angry face, so gruff crew show KSP's neutral face.
+
+## Legal
+
+This download is only the builder: code by racerx2 under MIT, with Python and its libraries bundled for Windows under their own licences (listed in Builder/README.txt). The KerbalCrew folder it builds holds art from your own copy of Kerbal Space Program, (c) Take-Two Interactive / Private Division, for your personal use: share the download, not the built folder. Not affiliated with or endorsed by Take-Two, Private Division or the makers of Kitten Space Agency.
+"""
+license = "MIT"
+tags = ["visual"]
+
+[releases]
+github = "racerx2/KerbalCrew"
+
+[links]
+forums = "https://forums.ahwoo.com/threads/kerbalcrew.0/"
+repository = "https://github.com/racerx2/KerbalCrew"
+bugtracker = "https://github.com/racerx2/KerbalCrew/issues"
+
+[compatibility]
+game_min = "2026.11.25.5949"
+os = ["windows", "linux"]
+
+[install]
+steps = [
+  "KerbalCrew installs unbuilt. Open the KerbalCrew mod folder, then Builder, and run 'KerbalCrew Builder.bat' (Windows) or 'KerbalCrew Builder.sh' (Linux). It builds the Kerbals into this folder from your own Kerbal Space Program 1.12.x.",
+  "Run the builder again after every KerbalCrew update or reinstall, and after a KSA or KSP update.",
+]

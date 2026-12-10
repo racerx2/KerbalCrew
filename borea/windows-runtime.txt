@@ -1,0 +1,5 @@
+KerbalCrew builder runtime: Python 3.12.10 (python.org Windows x64) with tkinter,
+plus the packages the build needs preinstalled in Lib/site-packages:
+UnityPy 1.25.4, numpy 2.5.5, Pillow 13.0.0, lz4, brotli, texture2ddecoder, astc-encoder-py, archspec, fsspec, attrs, tpk_ar.
+msvcp140.dll is the Microsoft Visual C++ runtime (14.40) that numpy also ships, placed here for UnityPy and astc-encoder.
+Licences: LICENSE.txt (Python and the libraries it includes) and each package's *.dist-info folder.
